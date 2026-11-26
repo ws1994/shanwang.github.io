@@ -20,6 +20,8 @@ I was a Postdoctoral Fellow in the Department of Computing, The Hong Kong Polyte
 
 ## News!
 
+- **Dec. 2026: I will serve as a PC member for ICDCS 2027 (Distributed Algorithms and Blockchain Track )!**
+
 - **Aug. 2026: I will serve as a PC member for NDSS 2027!**
 
 - **June 2026: I will serve as a PC member for USENIX Security 2027!**
