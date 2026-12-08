@@ -7,6 +7,8 @@ author_profile: true
 
 ## Professional Experience
 
+- 2026 - , Associate Professor, School of Computer Science and Technology, Shandong University.
+
 - 2023 -- 2026, Postdoctoral Fellow, Department of Computing, The Hong Kong Polytechnic University. Advisor: Prof. [Jiannong Cao](https://www4.comp.polyu.edu.hk/~csjcao/)
 
 ## Education
