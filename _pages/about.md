@@ -13,7 +13,7 @@ I am currently an Associate Professor in the School of Computer Science and Tech
 ---
 **Research Interests:** Blockchain
 
-**Email:** <shanwangsec@gmail.com> 
+**Email:** <shanwangsec@gmail.com> OR <shanwang@sdu.edu.cn>
 
 ~~<shan-cs.wang@polyu.edu.hk>~~ (Note: This PolyU email is no longer active and will no longer be used.)
 
