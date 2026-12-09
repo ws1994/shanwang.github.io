@@ -46,8 +46,6 @@ I am currently an Associate Professor in the School of Computer Science and Tech
 
 - **July 2025:** **Our research on Ethereum user anonymity was funded by the Ethereum Foundation Academic Grants! It's my first time serving as a Principal Investigator (PI)!** (EF_ESP Announcement at [Twitter](https://x.com/shanwan82472663/status/1943247013937832037), [Farcaster](https://farcaster.xyz/ef-esp/0x16b8dc3f), [Lens](https://hey.xyz/posts/39y9jwneg4yxb12tsew), [Bluesky](https://bsky.app/profile/ef-esp.bsky.social/post/3ltvbz4owlc2p))
 
-- **May 2025:** I will serve as a TPC member for The 22nd IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS 2025)!
-
 - **March 2025:** I will serve as a TPC member for IEEE Conference on Communications and Network Security (CNS) 2025!
 
 - **Feb. 2025:** **We received a bug bounty of $5000 [CVE-2025-43968] !**
