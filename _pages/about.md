@@ -20,6 +20,8 @@ I am currently an Associate Professor in the School of Computer Science and Tech
 
 ## News!
 
+- **Dec. 2026:** **One paper on Ethereum Anonymity has been accepted by USENIX Security 2027!**
+
 - **Dec. 2026:** **One paper on Bitcoin Anonymity has been accepted by INFOCOM 2027!**
 
 - **Dec. 2026:** I will serve as a PC member for ICDCS 2027!
