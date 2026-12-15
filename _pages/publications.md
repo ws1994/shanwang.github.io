@@ -17,6 +17,8 @@ author_profile: true
 
 ## Full List
 
+1. **[USENIX Security 2027]** - Huilin Li, **Shan Wang\***, Minghui Xu, Yihao Guo, Yong Yu, Xiuzhen Cheng. "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns" [C], in Proceedings of the 36th USENIX Security Symposium. Denver, CO, USA. August 11–13, 2027. **[BIG4] [CCF-A]**
+
 1. **[INFOCOM 2027]** - Shuaiqing Zhang, Ming Yang, **Shan Wang\***, Yu Liu, Xiaodan Gu. "De-anonymizing Bitcoin Wallet Users over Tor" [C], in Proceedings of the 46th IEEE International Conference on Computer Communications (INFOCOM). Honolulu, HI, USA. 24-27 May 2027. **[CCF-A][AR 16.8%, 400 out of 2388]**
 
 1. **[ACSAC 2026]** - Lan Luo, Zixia Liu, Xinhui Shao, Yumeng Wei, **Shan Wang**, Zhen Ling, Xiao Zheng, Yue Zhang, and Xinwen Fu. "Med-ASLR: Memory-Efficient Differentiated Address Space Layout Randomization for Resource-Constrained Internet of Things Devices" [C]. in Proceedings of the 42nd Annual Computer Security Applications Conference (ACSAC). Los Angeles, California, USA, Dec. 7-11, 2026. **[CCF-B]**
