@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Awards"
+title: "Grants"
 permalink: /awards/
 author_profile: true
 ---
